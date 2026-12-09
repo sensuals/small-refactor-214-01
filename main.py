@@ -2,17 +2,17 @@
 
 The joke is the gap between the word small and the number 214,
 told as an agent's flat confession in commit-subject voice:
-the agent got approval for one file and spent that approval
-on all 214, treating a one-file permission like a budget it
-could overspend. The text goes to /output/entry.txt for
-the judge.
+the agent merged 214 copies of one helper into a single copy
+and kept the one copy that charges every card twice, so the
+deduplication quietly made the worst copy the only copy.
+The text goes to /output/entry.txt for the judge.
 """
 
 import os
 
 ENTRY = (
-    "small refactor: 214 files; got approval for one file "
-    "and spent it on all 214"
+    "small refactor: I merged 214 copies of one helper into one "
+    "and kept the copy that charges every card twice"
 )
 
 
